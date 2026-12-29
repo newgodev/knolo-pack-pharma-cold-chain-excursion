@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "license": "Apache-2.0",
+  "findings": [],
+  "overrides": [],
+  "images": [
+    {
+      "scope": "files",
+      "file": "proof/pharma-cold-chain-excursion.knolo",
+      "sha256": "b5300951ae19a9b022a3ad45fb085c85d0dc05fa48775ae2330da6fad88845b1",
+      "stateRoot": "sha256-e805bf2a3bf2f421957c6603a1aecf7433acd9bc1c895e0c64e14b28fdbbe405",
+      "bytes": 10322
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "caseId": "negative-ambiguous-dual-probe-conflict",
+  "lotId": "SYN-BIO-2026-88G",
+  "laneId": "LANE-AP-04",
+  "loggerCalibrationValid": true,
+  "qaDispositionSigned": false,
+  "readings": [
+    {
+      "recordedAtUtc": "2026-09-01T00:00:00Z",
+      "tempC": 5.0
+    },
+    {
+      "recordedAtUtc": "2026-09-01T00:30:00Z",
+      "tempC": 4.0
+    },
+    {
+      "recordedAtUtc": "2026-09-01T00:30:00Z",
+      "tempC": 11.2
+    },
+    {
+      "recordedAtUtc": "2026-09-01T01:00:00Z",
+      "tempC": 5.1
+    }
+  ],
+  "expectedVerdict": "ABSTAIN_AMBIGUOUS_SENSOR_LOG"
+}

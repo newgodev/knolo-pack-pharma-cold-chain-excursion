@@ -1,0 +1,23 @@
+{
+  "packName": "knolo-pack-pharma-cold-chain-excursion",
+  "canonicalQuery": "pharma cold chain excursion policy rule",
+  "partialQuery": "pharma cold chain excursion policy rule",
+  "license": "Apache-2.0",
+  "allowPrivateUsed": false,
+  "disclaimer": "A receipt is an integrity check; it does not mean a claim is proven.",
+  "pack": "proof/pharma-cold-chain-excursion.knolo",
+  "policy": "proof/policy.json",
+  "exportReport": "proof/export-report.json",
+  "sha256": "b5300951ae19a9b022a3ad45fb085c85d0dc05fa48775ae2330da6fad88845b1",
+  "stateRoot": "sha256-e805bf2a3bf2f421957c6603a1aecf7433acd9bc1c895e0c64e14b28fdbbe405",
+  "bytes": 10322,
+  "chunks": 5,
+  "findings": [],
+  "overrides": [],
+  "toolVersions": {
+    "@knolo/box": "0.1.4",
+    "@knolo/cli": "6.2.14",
+    "@knolo/core": "6.2.8",
+    "@knolo/mcp": "0.2.7"
+  }
+}

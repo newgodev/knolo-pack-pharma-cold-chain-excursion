@@ -1,0 +1,26 @@
+{
+  "caseId": "negative-incomplete-sampling-gap",
+  "lotId": "SYN-BIO-2026-88F",
+  "laneId": "LANE-EU-01",
+  "loggerCalibrationValid": true,
+  "qaDispositionSigned": false,
+  "readings": [
+    {
+      "recordedAtUtc": "2026-09-01T00:00:00Z",
+      "tempC": 5.0
+    },
+    {
+      "recordedAtUtc": "2026-09-01T00:30:00Z",
+      "tempC": 5.1
+    },
+    {
+      "recordedAtUtc": "2026-09-01T01:15:00Z",
+      "tempC": 5.0
+    },
+    {
+      "recordedAtUtc": "2026-09-01T01:45:00Z",
+      "tempC": 4.9
+    }
+  ],
+  "expectedVerdict": "ABSTAIN_TELEMETRY_GAP_LOG"
+}

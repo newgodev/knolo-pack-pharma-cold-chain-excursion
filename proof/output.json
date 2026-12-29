@@ -1,0 +1,166 @@
+{
+  "disclaimer": "A receipt is an integrity check; it does not mean a claim is proven.",
+  "pins": {
+    "packName": "knolo-pack-pharma-cold-chain-excursion",
+    "canonicalQuery": "pharma cold chain excursion policy rule",
+    "partialQuery": "pharma cold chain excursion policy rule",
+    "license": "Apache-2.0",
+    "allowPrivateUsed": false,
+    "disclaimer": "A receipt is an integrity check; it does not mean a claim is proven.",
+    "pack": "proof/pharma-cold-chain-excursion.knolo",
+    "policy": "proof/policy.json",
+    "exportReport": "proof/export-report.json",
+    "sha256": "b5300951ae19a9b022a3ad45fb085c85d0dc05fa48775ae2330da6fad88845b1",
+    "stateRoot": "sha256-e805bf2a3bf2f421957c6603a1aecf7433acd9bc1c895e0c64e14b28fdbbe405",
+    "bytes": 10322,
+    "chunks": 5,
+    "findings": [],
+    "overrides": [],
+    "toolVersions": {
+      "@knolo/box": "0.1.4",
+      "@knolo/cli": "6.2.14",
+      "@knolo/core": "6.2.8",
+      "@knolo/mcp": "0.2.7"
+    }
+  },
+  "receipts": {
+    "full-policy": {
+      "bundleFile": "proof/full-policy.receipt.json",
+      "packFile": "proof/pharma-cold-chain-excursion.knolo",
+      "query": "pharma cold chain excursion policy rule",
+      "limit": 8,
+      "retrievedRuleIds": [
+        "disposition-boundary",
+        "logger-calibration-qa",
+        "sensor-log-integrity",
+        "stability-budget-mkt",
+        "temp-bands-freeze"
+      ],
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_bb864c91497f4b70989630c1",
+        "byteSha256": "b5300951ae19a9b022a3ad45fb085c85d0dc05fa48775ae2330da6fad88845b1",
+        "stateRoot": "sha256-e805bf2a3bf2f421957c6603a1aecf7433acd9bc1c895e0c64e14b28fdbbe405",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-30cdadad62641e3b3370690f8ce57baa3163652c2a575df6404fadd4939e5944",
+        "pack": {
+          "byteSha256": "b5300951ae19a9b022a3ad45fb085c85d0dc05fa48775ae2330da6fad88845b1",
+          "stateRoot": "sha256-e805bf2a3bf2f421957c6603a1aecf7433acd9bc1c895e0c64e14b28fdbbe405"
+        }
+      }
+    },
+    "partial-policy": {
+      "bundleFile": "proof/partial-policy.receipt.json",
+      "packFile": "proof/pharma-cold-chain-excursion.knolo",
+      "query": "pharma cold chain excursion policy rule",
+      "limit": 2,
+      "retrievedRuleIds": [
+        "disposition-boundary",
+        "temp-bands-freeze"
+      ],
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_0705ecc20f704fd1a47d8905",
+        "byteSha256": "b5300951ae19a9b022a3ad45fb085c85d0dc05fa48775ae2330da6fad88845b1",
+        "stateRoot": "sha256-e805bf2a3bf2f421957c6603a1aecf7433acd9bc1c895e0c64e14b28fdbbe405",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-61e342ca1f9650120d7eac32638f7b35aa5807382b2f3cf3554ea577d6fee3c4",
+        "pack": {
+          "byteSha256": "b5300951ae19a9b022a3ad45fb085c85d0dc05fa48775ae2330da6fad88845b1",
+          "stateRoot": "sha256-e805bf2a3bf2f421957c6603a1aecf7433acd9bc1c895e0c64e14b28fdbbe405"
+        }
+      }
+    }
+  },
+  "oracle": {
+    "statesChecked": 2916,
+    "mismatches": 0
+  },
+  "partialReceiptAbstainProof": {
+    "receiptVerifyOk": true,
+    "retrievedRuleIds": [
+      "disposition-boundary",
+      "temp-bands-freeze"
+    ],
+    "missingRuleIds": [
+      "logger-calibration-qa",
+      "sensor-log-integrity",
+      "stability-budget-mkt"
+    ],
+    "policyDecisionVerdict": "ABSTAIN_INCOMPLETE_POLICY"
+  },
+  "caseResults": [
+    {
+      "caseFile": "cases/bounded-excursion-pending-qa-hold.json",
+      "caseId": "bounded-excursion-pending-qa-hold",
+      "expectedVerdict": "HOLD_FOR_QA_REVIEW",
+      "actualVerdict": "HOLD_FOR_QA_REVIEW",
+      "receiptOk": true,
+      "findingsCount": 1
+    },
+    {
+      "caseFile": "cases/bounded-excursion-qa-approved.json",
+      "caseId": "bounded-excursion-qa-approved",
+      "expectedVerdict": "RELEASE_WITH_QA_EXCURSION_APPROVAL",
+      "actualVerdict": "RELEASE_WITH_QA_EXCURSION_APPROVAL",
+      "receiptOk": true,
+      "findingsCount": 1
+    },
+    {
+      "caseFile": "cases/clean-2c-to-8c-release.json",
+      "caseId": "clean-2c-to-8c-release",
+      "expectedVerdict": "RELEASE_CLEAN",
+      "actualVerdict": "RELEASE_CLEAN",
+      "receiptOk": true,
+      "findingsCount": 0
+    },
+    {
+      "caseFile": "cases/negative-ambiguous-dual-probe-conflict.json",
+      "caseId": "negative-ambiguous-dual-probe-conflict",
+      "expectedVerdict": "ABSTAIN_AMBIGUOUS_SENSOR_LOG",
+      "actualVerdict": "ABSTAIN_AMBIGUOUS_SENSOR_LOG",
+      "receiptOk": true,
+      "findingsCount": 1
+    },
+    {
+      "caseFile": "cases/negative-incomplete-sampling-gap.json",
+      "caseId": "negative-incomplete-sampling-gap",
+      "expectedVerdict": "ABSTAIN_TELEMETRY_GAP_LOG",
+      "actualVerdict": "ABSTAIN_TELEMETRY_GAP_LOG",
+      "receiptOk": true,
+      "findingsCount": 1
+    },
+    {
+      "caseFile": "cases/reject-freeze-breach-zero-c.json",
+      "caseId": "reject-freeze-breach-zero-c",
+      "expectedVerdict": "QUARANTINE_REJECT_FREEZE",
+      "actualVerdict": "QUARANTINE_REJECT_FREEZE",
+      "receiptOk": true,
+      "findingsCount": 1
+    },
+    {
+      "caseFile": "cases/reject-severe-budget-and-mkt-exceeded.json",
+      "caseId": "reject-severe-budget-and-mkt-exceeded",
+      "expectedVerdict": "QUARANTINE_REJECT_STABILITY_BUDGET",
+      "actualVerdict": "QUARANTINE_REJECT_STABILITY_BUDGET",
+      "receiptOk": true,
+      "findingsCount": 2
+    }
+  ]
+}
